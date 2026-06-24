@@ -48,7 +48,6 @@ namespace uplaod_image_pdf_._.Controllers
             var result = await profileService.UploadProfilePhototAsync(profileId, dto);
 
             if (!result.Success) return BadRequest(result.Message);
-
             return Ok(new {result , Message = "Photo uploaded successfully" });
         }
 
